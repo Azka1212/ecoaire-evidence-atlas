@@ -23,6 +23,10 @@ test("comparison filters and source tracing work", async ({ page }) => {
   );
   await page.keyboard.press("Escape");
   await expect(page.getByRole("dialog")).not.toBeVisible();
+  await page.locator(".skip-link").focus();
+  await page.keyboard.press("Enter");
+  await expect(page.locator("main")).toBeFocused();
+  await expect(page.locator(".dimension")).toHaveCount(3);
   expect(errors).toEqual([]);
 });
 test("study charts show correct transformations and provenance", async ({

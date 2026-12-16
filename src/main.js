@@ -381,6 +381,10 @@ dialog.addEventListener("click", (e) => {
   }
 });
 window.addEventListener("hashchange", () => {
+  if (location.hash === "#main") {
+    main.focus();
+    return;
+  }
   routeFromHash();
   render();
   window.scrollTo({ top: 0, behavior: "instant" });
