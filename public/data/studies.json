@@ -1,0 +1,395 @@
+{
+  "schemaVersion": "1.0",
+  "curatedOn": "2026-12-16",
+  "hypothesis": {
+    "name": "Propagule pressure hypothesis",
+    "networkId": "PP",
+    "formulation": "Greater arrival pressure can increase establishment success, conditional on the organism, receiving environment, and the way arrival and success are defined.",
+    "definitionType": "Project synthesis; not a verbatim network definition",
+    "networkUrl": "https://v2020.hi-knowledge.org/invasion-biology/",
+    "workbookUrl": "https://v2020.hi-knowledge.org/invasion-biology/excel/Hi-K_Propagule_pressure.xlsx",
+    "scope": "One focal hypothesis, three purposively selected publications; no meta-analysis or estimate of general support."
+  },
+  "studies": [
+    {
+      "id": "drake",
+      "short": "Drake et al.",
+      "year": 2005,
+      "number": "01",
+      "color": "#22766d",
+      "title": "Propagule pressure and persistence in experimental populations",
+      "authors": "John M. Drake, Peter Baggenstos & David M. Lodge",
+      "journal": "Biology Letters 1(4), 480–483",
+      "doi": "10.1098/rsbl.2005.0375",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1626370/",
+      "organism": "Daphnia magna",
+      "common": "Water fleas",
+      "setting": "Controlled microcosms",
+      "design": "Experimental",
+      "location": "Greenhouse, University of Notre Dame, USA",
+      "pressure": "Immigration rate",
+      "pressureUnit": "individuals per day",
+      "endpoint": "Persistence at day 41",
+      "timescale": "41 days",
+      "sample": "112 populations · 16 treatments · 7 replicates",
+      "tagline": "Persistence under continued immigration",
+      "summary": "A factorial test separates the size of each introduction from its frequency. Their product defines the planned immigration rate.",
+      "support": "Supports a rate-based formulation",
+      "limitation": "Introductions stopped after extinction. Persistence with continuing immigration does not establish that populations would sustain themselves after immigration ceased.",
+      "references": [
+        {
+          "id": "d-method",
+          "label": "Methods §2(a): Experiment; Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1626370/#sec3"
+        },
+        {
+          "id": "d-test",
+          "label": "Methods §2(b)(ii): Persistence",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1626370/#sec6"
+        },
+        {
+          "id": "d-persist",
+          "label": "Results §3(b): Persistence",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1626370/#sec10"
+        },
+        {
+          "id": "d-growth",
+          "label": "Results §3(a); Figure 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1626370/#sec9"
+        },
+        {
+          "id": "d-extinct",
+          "label": "Results §3(c); Table 2",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1626370/#sec11"
+        }
+      ],
+      "claims": [
+        {
+          "id": "d-h",
+          "dimension": "H",
+          "text": "Higher immigration rate should improve population persistence; size and timing may add effects beyond that rate.",
+          "refs": ["d-method", "d-test"]
+        },
+        {
+          "id": "d-o",
+          "dimension": "O",
+          "text": "Introduce 2, 4, 6 or 8 female Daphnia every 2, 4, 6 or 8 days. Planned immigration rate equals individuals per event divided by days between events (0.25–4 individuals/day).",
+          "refs": ["d-method"]
+        },
+        {
+          "id": "d-o2",
+          "dimension": "O",
+          "text": "Persistence is presence at day 41. Final abundance and time to extinction are separate outcomes.",
+          "refs": ["d-test", "d-growth", "d-extinct"]
+        },
+        {
+          "id": "d-c",
+          "dimension": "C",
+          "text": "Parthenogenetic females in approximately 750-mL microcosms; food supplied ad libitum. No further individuals were added to populations once extinct.",
+          "refs": ["d-method"]
+        },
+        {
+          "id": "d-e",
+          "dimension": "E",
+          "text": "Immigration rate positively predicted persistence (logistic regression, p = 0.009). Twelve of 112 populations became extinct.",
+          "refs": ["d-persist"],
+          "status": "support"
+        },
+        {
+          "id": "d-e2",
+          "dimension": "E",
+          "text": "After accounting for immigration rate, neither event size nor frequency added a significant persistence effect at α = 0.05. This does not prove their effects are zero.",
+          "refs": ["d-persist"],
+          "status": "neutral"
+        },
+        {
+          "id": "d-e3",
+          "dimension": "E",
+          "text": "Frequency additionally predicted final abundance (p = 0.007); event size did not (p = 0.928). The conclusion depends on the chosen outcome.",
+          "refs": ["d-growth"],
+          "status": "support"
+        }
+      ],
+      "numbers": {
+        "sizes": [2, 4, 6, 8],
+        "intervals": [8, 6, 4, 2],
+        "replicates": 7,
+        "duration": 41,
+        "populations": 112,
+        "extinctions": 12,
+        "persistenceP": 0.009
+      },
+      "crosswalk": {
+        "present": true,
+        "rows": [32, 33],
+        "expert": "Supported",
+        "note": "Hi Knowledge codes total number released, with separate rows for recruitment/reproduction and establishment/persistence. The full paper refines the exposure to planned immigration rate. These are two records from one publication, not independent studies."
+      }
+    },
+    {
+      "id": "korsu",
+      "short": "Korsu & Huusko",
+      "year": 2009,
+      "number": "02",
+      "color": "#a05a36",
+      "title": "Propagule pressure and initial dispersal as determinants of establishment success of brook trout (Salvelinus fontinalis Mitchill 1814)",
+      "authors": "Kai Korsu & Ari Huusko",
+      "journal": "Aquatic Invasions 4(4), 619–626",
+      "doi": "10.3391/ai.2009.4.4.8",
+      "url": "https://pdfs.semanticscholar.org/afda/c14d4e4c606d34c013a3c3daf2add576f162.pdf",
+      "organism": "Salvelinus fontinalis",
+      "common": "Brook trout",
+      "setting": "Finnish catchments",
+      "design": "Observational",
+      "location": "54 catchments across Finland (61°–67° N)",
+      "pressure": "Cumulative stocking",
+      "pressureUnit": "individuals released per site",
+      "endpoint": "Established population at a site",
+      "timescale": "Historical releases + field surveys",
+      "sample": "54 catchments · stocking records + surveys",
+      "tagline": "Establishment after historical stocking",
+      "summary": "Recorded fish introductions are linked to presence or absence in suitable habitats. A separate tagging analysis examines initial dispersal.",
+      "support": "Supports a cumulative-release association",
+      "limitation": "Catchments and sampling habitats were selected non-randomly. The relationship is observational; about 8,000 is a median at successful sites, not a universal threshold.",
+      "references": [
+        {
+          "id": "k-h",
+          "label": "Introduction, pp. 619–620",
+          "url": "https://pdfs.semanticscholar.org/afda/c14d4e4c606d34c013a3c3daf2add576f162.pdf#page=2"
+        },
+        {
+          "id": "k-method",
+          "label": "Material and Methods: Propagule pressure, pp. 620–621",
+          "url": "https://pdfs.semanticscholar.org/afda/c14d4e4c606d34c013a3c3daf2add576f162.pdf#page=3"
+        },
+        {
+          "id": "k-result",
+          "label": "Results: Propagule pressure; Table 2; Figure 1, p. 622",
+          "url": "https://pdfs.semanticscholar.org/afda/c14d4e4c606d34c013a3c3daf2add576f162.pdf#page=4"
+        },
+        {
+          "id": "k-limit",
+          "label": "Methods p. 621; Discussion pp. 622–623",
+          "url": "https://pdfs.semanticscholar.org/afda/c14d4e4c606d34c013a3c3daf2add576f162.pdf#page=5"
+        },
+        {
+          "id": "k-dispersal",
+          "label": "Initial dispersal; Table 1, pp. 621–622",
+          "url": "https://pdfs.semanticscholar.org/afda/c14d4e4c606d34c013a3c3daf2add576f162.pdf#page=4"
+        }
+      ],
+      "claims": [
+        {
+          "id": "k-hyp",
+          "dimension": "H",
+          "text": "Establishment should increase with propagule pressure, with initial dispersal potentially helping introduced fish reach suitable reproductive habitat.",
+          "refs": ["k-h"]
+        },
+        {
+          "id": "k-o",
+          "dimension": "O",
+          "text": "Use log-transformed total fish released per site, number of introduction events, and years since the last event as logistic-regression predictors.",
+          "refs": ["k-method"]
+        },
+        {
+          "id": "k-o2",
+          "dimension": "O",
+          "text": "Combine stocking records, prior information and 2007 electrofishing to classify presence/absence of established populations in 54 catchments. The tagging data answer a separate dispersal question.",
+          "refs": ["k-method", "k-dispersal"]
+        },
+        {
+          "id": "k-c",
+          "dimension": "C",
+          "text": "Deliberate introductions into Finnish streams and lakes. Surveys targeted habitats likely to support natural reproduction; stocking decisions and catchment inclusion were not random.",
+          "refs": ["k-method"]
+        },
+        {
+          "id": "k-e",
+          "dimension": "E",
+          "text": "Total individuals released was positively associated with establishment (coefficient on ln releases = 0.493; p = 0.003). Nagelkerke R² = 0.28.",
+          "refs": ["k-result"],
+          "status": "support"
+        },
+        {
+          "id": "k-e2",
+          "dimension": "E",
+          "text": "Introduction-event count (p = 0.949) and elapsed years (p = 0.100) were not retained. The approximately 8,000 released fish is the median at successful sites.",
+          "refs": ["k-result"],
+          "status": "neutral"
+        }
+      ],
+      "numbers": {
+        "catchments": 54,
+        "coefficient": 0.493,
+        "intercept": -4.493,
+        "coefficientSE": 0.165,
+        "p": 0.003,
+        "medianSuccessful": 8000,
+        "nagelkerkeR2": 0.28,
+        "eventsP": 0.949,
+        "elapsedYearsP": 0.1
+      },
+      "crosswalk": {
+        "present": false,
+        "rows": [],
+        "expert": null,
+        "note": "No matching publication was found in the retrieved Hi Knowledge propagule-pressure workbook. Included through a supplementary full-text search; evidence labels here are project interpretations."
+      }
+    },
+    {
+      "id": "acosta",
+      "short": "Acosta et al.",
+      "year": 2015,
+      "number": "03",
+      "color": "#566a95",
+      "title": "Dynamics of an experimental microbial invasion",
+      "authors": "Francisco Acosta, Richard M. Zamor, Fares Z. Najar, Bruce A. Roe & K. David Hambright",
+      "journal": "PNAS 112(37), 11594–11599",
+      "doi": "10.1073/pnas.1505204112",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4577205/",
+      "organism": "Prymnesium parvum",
+      "common": "Golden alga",
+      "setting": "Lake-derived assemblages",
+      "design": "Experimental",
+      "location": "Lake Texoma microbial assemblages, Oklahoma/Texas, USA",
+      "pressure": "Single inoculation density",
+      "pressureUnit": "cells per mL",
+      "endpoint": "Cell density after 7 days",
+      "timescale": "7 days after inoculation",
+      "sample": "18 factorial microcosms + 3 controls",
+      "tagline": "Short-term invasion in a microbial community",
+      "summary": "A single inoculation varies initial cell density within two nutrient treatments. Community composition and final invader density are measured separately.",
+      "support": "Supports an inoculum-density formulation",
+      "limitation": "Lake-derived communities were adjusted to 2.3 ppt salinity and 15 °C. Seven-day density and detection do not demonstrate long-term establishment; nutrients and diversity were not independently manipulated.",
+      "references": [
+        {
+          "id": "a-h",
+          "label": "Introduction: final paragraph before Results",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4577205/#:~:text=We%20hypothesized%20that"
+        },
+        {
+          "id": "a-method",
+          "label": "Materials and Methods: Experimental Design",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4577205/#s8"
+        },
+        {
+          "id": "a-success",
+          "label": "Results: Invasion Success; Figure 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4577205/#s3"
+        },
+        {
+          "id": "a-stats",
+          "label": "Table S3: final cell concentration GLM",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4577205/#st03"
+        },
+        {
+          "id": "a-community",
+          "label": "Results: Community Diversity Manipulation; Table 1",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4577205/#s2"
+        },
+        {
+          "id": "a-limit",
+          "label": "Discussion",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4577205/#s6"
+        }
+      ],
+      "claims": [
+        {
+          "id": "a-hyp",
+          "dimension": "H",
+          "text": "Increased propagule pressure should facilitate invasion of natural lake microbial assemblages; nutrient supply and community resistance are considered alongside it.",
+          "refs": ["a-h", "a-method"]
+        },
+        {
+          "id": "a-o",
+          "dimension": "O",
+          "text": "Add one inoculation with approximately 64, 643 or 6,430 cells/mL. Cross these three levels with two nutrient treatments, each triplicated; maintain three additional unmanipulated controls.",
+          "refs": ["a-success", "a-method"]
+        },
+        {
+          "id": "a-o2",
+          "dimension": "O",
+          "text": "Analyze final P. parvum cell concentration on day 15, seven days after inoculation on day 8. The statistical endpoint is concentration, not a long-term establishment probability.",
+          "refs": ["a-stats", "a-method"]
+        },
+        {
+          "id": "a-c",
+          "dimension": "C",
+          "text": "Natural freshwater assemblages from Lake Texoma, prefiltered at 63 µm, were incubated at 15 °C and adjusted to 2.3 ppt salinity. Nutrient addition also changed eukaryotic diversity.",
+          "refs": ["a-method", "a-community"]
+        },
+        {
+          "id": "a-e",
+          "dimension": "E",
+          "text": "Propagule-pressure treatment predicted final cell concentration (GLM, p < 0.001). The high treatment reached 7,764 ± 1,616 cells/mL (mean ± SD); low-treatment cells became undetectable.",
+          "refs": ["a-success", "a-stats"],
+          "status": "support"
+        },
+        {
+          "id": "a-e2",
+          "dimension": "E",
+          "text": "Nutrient treatment did not predict final invader concentration (p = 1 in Table S3). That result does not isolate an independent diversity effect or test introduction frequency.",
+          "refs": ["a-stats", "a-community"],
+          "status": "neutral"
+        }
+      ],
+      "numbers": {
+        "initialDensity": [64, 643, 6430],
+        "durationAfterInoculation": 7,
+        "inoculationDay": 8,
+        "finalDay": 15,
+        "nutrientLevels": 2,
+        "replicates": 3,
+        "factorialMicrocosms": 18,
+        "controls": 3,
+        "highFinalMean": 7764,
+        "highFinalSD": 1616,
+        "mediumFinalMean": 14,
+        "mediumFinalSD": 34,
+        "salinityPpt": 2.3,
+        "temperatureC": 15,
+        "p": "<0.001"
+      },
+      "crosswalk": {
+        "present": false,
+        "rows": [],
+        "expert": null,
+        "note": "No matching publication was found in the retrieved workbook. This supplementary study tests transfer of the hypothesis to a microbial community, with its salinity adjustment explicitly retained as context."
+      }
+    }
+  ],
+  "interpretations": [
+    {
+      "id": "measurement",
+      "label": "Different measurements",
+      "title": "Rate, cumulative total and density quantify different exposures.",
+      "text": "Changing the unit alone is a measurement difference. But a cumulative historical release, an ongoing immigration process and a single pulse describe different temporal exposures. None can be converted to the others without information about duration, volume and survival.",
+      "studies": ["drake", "korsu", "acosta"],
+      "claims": ["d-o", "k-o", "a-o"]
+    },
+    {
+      "id": "meaning",
+      "label": "Different meanings of success",
+      "title": "Being present is not the same as being self-sustaining.",
+      "text": "Drake measures persistence during a regime that continues introductions while a population survives. Korsu & Huusko seek established populations after historical stocking. Acosta measures short-term cell concentration. Calling all three establishment would hide a substantive shift in the claim being tested.",
+      "studies": ["drake", "korsu", "acosta"],
+      "claims": ["d-o2", "k-o2", "a-o2"]
+    },
+    {
+      "id": "context",
+      "label": "Different ecological contexts",
+      "title": "A hypothesis needs conditions, not just a direction.",
+      "text": "Parthenogenetic Daphnia in fed containers, deliberately stocked fish in selected suitable habitats, and a mixotrophic alga in salinity-adjusted lake assemblages face different constraints. These studies do not independently isolate the causes of their differences.",
+      "studies": ["drake", "korsu", "acosta"],
+      "claims": ["d-c", "k-c", "a-c"]
+    },
+    {
+      "id": "evidence",
+      "label": "Different inferential strength",
+      "title": "Compatible results do not identify one universal mechanism.",
+      "text": "Two controlled manipulations support exposure effects within their systems. The stocking study supplies an association in field conditions. Null component tests are neutral on those narrower formulations; they do not refute the broad hypothesis. The three papers were selected for contrast, not for estimating the literature-wide balance of support.",
+      "studies": ["drake", "korsu", "acosta"],
+      "claims": ["d-e", "d-e2", "k-e", "k-e2", "a-e", "a-e2"]
+    }
+  ]
+}

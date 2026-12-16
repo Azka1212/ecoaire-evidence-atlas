@@ -1,0 +1,30 @@
+{
+  "retrieved": "2026-12-16",
+  "note": "Hashes identify local research snapshots. Originals are excluded from the public repository; public records are attributed paraphrases and numerical summaries.",
+  "sources": [
+    {
+      "id": "drake",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1626370/",
+      "localWorkingCopy": "drake-fulltext.html",
+      "sha256": "b6ee7114140c147aaa9bf2c9bb910bcc43a6f119f970b8a9f3a17331b1547cd8"
+    },
+    {
+      "id": "korsu",
+      "url": "https://pdfs.semanticscholar.org/afda/c14d4e4c606d34c013a3c3daf2add576f162.pdf",
+      "localWorkingCopy": "trout.pdf",
+      "sha256": "5e8b42ea4fe832b8f854dc44bad8bf0970d767f7338128826088b40e109eafca"
+    },
+    {
+      "id": "acosta",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4577205/",
+      "localWorkingCopy": "microbe-fulltext.html",
+      "sha256": "6f9d545617630df57db78e3727ffd0ee63c263dc50dab61a13a79aec7ab18575"
+    },
+    {
+      "id": "hi-knowledge",
+      "url": "https://v2020.hi-knowledge.org/invasion-biology/excel/Hi-K_Propagule_pressure.xlsx",
+      "localWorkingCopy": "Hi-K_Propagule_pressure.xlsx",
+      "sha256": "c41cbcf00ea9075918d7b27545e56f277312aa255e2c611c860b8afd29f920e3"
+    }
+  ]
+}

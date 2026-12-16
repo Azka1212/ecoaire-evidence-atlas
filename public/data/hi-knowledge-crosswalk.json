@@ -1,0 +1,51 @@
+{
+  "source": "https://v2020.hi-knowledge.org/invasion-biology/excel/Hi-K_Propagule_pressure.xlsx",
+  "sheet": "Relevant papers",
+  "retrieved": "2026-12-16",
+  "sha256": "c41cbcf00ea9075918d7b27545e56f277312aa255e2c611c860b8afd29f920e3",
+  "records": [
+    {
+      "row": 32,
+      "values": {
+        "Author(s)": "Drake, John M.; Baggenstos, Peter; Lodge, David M.",
+        "Year": "2005",
+        "Title": "Propagule pressure and persistence in experimental populations",
+        "Journal": "Biology letters 1(4), pp. 480–483",
+        "Supported/Undecided/Questioned": "Supported",
+        "Measure of propagule pressure": "Total number released",
+        "Measure of invasion success": "Recruitment, reproduction",
+        "Crustaceans": "1",
+        "Any invertebrates": "x",
+        "Any animals": "x",
+        "Species name(s)": "Daphnia magna",
+        "North America": "x",
+        "Terrestrial/Freshwater/Marine": "Freshwater",
+        "QuantitativeS/QuantitativeNS/Qualitative": "QuantitativeS",
+        "Experimental/Observational or correlational": "Experimental",
+        "Lab/Enclosure/Field": "Lab"
+      }
+    },
+    {
+      "row": 33,
+      "values": {
+        "Author(s)": "Drake, John M.; Baggenstos, Peter; Lodge, David M.",
+        "Year": "2005",
+        "Title": "Propagule pressure and persistence in experimental populations",
+        "Journal": "Biology letters 1(4), pp. 480–483",
+        "Supported/Undecided/Questioned": "Supported",
+        "Measure of propagule pressure": "Total number released",
+        "Measure of invasion success": "Establishment, persistence",
+        "Crustaceans": "1",
+        "Any invertebrates": "x",
+        "Any animals": "x",
+        "Species name(s)": "Daphnia magna",
+        "North America": "x",
+        "Terrestrial/Freshwater/Marine": "Freshwater",
+        "QuantitativeS/QuantitativeNS/Qualitative": "QuantitativeS",
+        "Experimental/Observational or correlational": "Experimental",
+        "Lab/Enclosure/Field": "Lab"
+      }
+    }
+  ],
+  "note": "Two records from one paper. Korsu & Huusko (2009) and Acosta et al. (2015) were not found in this workbook; they are supplementary selections. The expert annotations are retained separately from the project interpretations."
+}

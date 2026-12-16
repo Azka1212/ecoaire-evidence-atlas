@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#123e46" />
+    <meta
+      name="description"
+      content="Explore how three freshwater studies interpret and test the propagule pressure hypothesis. Compare hypotheses, operationalizations, contexts and source-linked evidence."
+    />
+    <title>Evidence Atlas | Freshwater invasions</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  </head>
+  <body>
+    <a href="#main" class="skip-link">Skip to evidence</a>
+    <header class="site-header">
+      <a class="brand" href="#compare" aria-label="Evidence Atlas home"
+        ><span class="brand-icon" aria-hidden="true">≈</span> Evidence
+        Atlas<span class="brand-sub">FRESHWATER ECOLOGY</span></a
+      >
+      <nav aria-label="Main navigation">
+        <a href="#compare" data-route="compare">Compare studies</a
+        ><a href="#explore" data-route="explore">Study explorer</a
+        ><a href="#interpret" data-route="interpret"
+          >Interpret the differences</a
+        >
+      </nav>
+      <a
+        class="header-source"
+        href="https://v2020.hi-knowledge.org/invasion-biology/"
+        target="_blank"
+        rel="noopener noreferrer"
+        >Hi Knowledge ↗</a
+      >
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <footer>
+      <div>
+        <strong>Evidence Atlas</strong>
+        <p>Three studies. One hypothesis. Different tests.</p>
+      </div>
+      <div>
+        <a href="./docs/methodology.pdf" target="_blank"
+          >Methodology · 1 page ↗</a
+        ><a href="./data/studies.json" download>Download extracted data ↓</a
+        ><a
+          id="repository-link"
+          href="https://github.com/Azka1212/ecoaire-evidence-atlas"
+          >Source code ↗</a
+        >
+      </div>
+      <p class="fine">
+        A focused literature comparison for EcoAIRE · Ref. 44/2026<br />Curated
+        with AI assistance; interpretation and limitations are documented.
+      </p>
+    </footer>
+    <dialog id="source-dialog" aria-labelledby="source-title">
+      <div id="source-content"></div>
+      <button class="dialog-close" aria-label="Close source details">×</button>
+    </dialog>
+    <div
+      id="announcement"
+      class="sr-only"
+      role="status"
+      aria-live="polite"
+    ></div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
