@@ -1,6 +1,6 @@
 # Validation
 
-Checked 16 December 2026.
+Initial checks: 16 December 2026. Final submission review: 17 December 2026.
 
 ## Local environment
 

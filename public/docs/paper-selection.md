@@ -36,11 +36,3 @@ All three have findings compatible with the broad hypothesis; this was not used 
 The official network links a downloadable workbook, `Hi-K_Propagule_pressure.xlsx`. Both worksheets were inspected. The “Relevant papers” sheet includes Drake in **rows 32 and 33**, both coded Supported, for different invasion-success measures. Its broad exposure label is “Total number released”; the full paper allows refinement to planned immigration rate. The “Glossary” distinguishes statistical from descriptive evidence, designs and habitat categories. These expert labels are retained in a separate crosswalk and are not silently overwritten.
 
 Korsu & Huusko and Acosta were not found in this retrieved workbook. They were added through supplementary searching; their inclusion and evidence assessments are project interpretations. The workbook is an expert-curated starting resource, not a constraint that every selected study must appear in it. The downloaded file checksum, source URL and selected records are recorded in `data/hi-knowledge-crosswalk.json`.
-
-## Alternatives considered
-
-- **Sinclair & Arnott (2016), Strength in size not numbers**, DOI 10.1007/s10530-015-1022-0: valuable reproductive-mode and timing contrast, but the accessible publisher page supplied an abstract rather than verifiable full methods/results. Excluded rather than extrapolating beyond the abstract.
-- **Chadwell & Engelhardt (2008)**, DOI 10.1111/j.1365-2664.2007.01384.x: strong freshwater plant and restoration relevance, and present in the expert workbook. Search-indexed passages were available, but complete full-text retrieval was inconsistent. Not used as a primary source for an app intended to be easy to audit.
-- **Li et al. (2015)**, DOI 10.1371/journal.pone.0142586: accessible experimental aquatic-plant paper, but its community re-establishment/restoration framing introduces an additional domain shift from non-native invasion. The selected studies already provide sufficient conceptual contrast.
-
-These exclusions concern fit and auditability for this small exercise, not judgments of paper quality.
