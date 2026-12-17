@@ -73,9 +73,6 @@ The static production site is generated in `dist/`. The [GitHub Actions workflow
 - `tests/`: data/model and browser tests.
 - `scripts/make_methodology.py`: regenerates the methodology PDF from Markdown using Python and ReportLab.
 
-## AI assistance disclosure
-
-OpenAI Codex assisted with literature searching and selection, source extraction and interpretation, application design and implementation, documentation, and verification. Scientific interpretations are AI-assisted; no independent human expert validation is claimed. Source locators, extracted material and limitations are provided for verification.
 
 ## License
 
